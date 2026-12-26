@@ -38,6 +38,9 @@ colorscheme darkplus
 Replace `codedark` with `darkplus` in your `.vimrc`, including the options:
 `g:codedark_italics` is now `g:darkplus_italics`.
 
+Instead of `g:codedark_modern`, use
+[vim-darkmodern](https://github.com/mys721tx/vim-darkmodern).
+
 ## Options
 
 Set these before `colorscheme darkplus`:
@@ -45,8 +48,6 @@ Set these before `colorscheme darkplus`:
 ```vim
 " Use fewer colors, like the older Visual Studio style
 let g:darkplus_conservative=1
-" Use the Dark Modern colors
-let g:darkplus_modern=1
 " Use italics for comments
 let g:darkplus_italics=1
 " Make the background transparent
