@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="478" viewBox="0 0 900 478" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace">
+<rect width="900" height="478" fill="#1E1E1E"/>
+<path d="M494.5 34V464" stroke="#444444"/>
+<path d="M784.5 34V464" stroke="#444444"/>
+<text x="20" y="32" fill="#FFFFFF" font-size="21">vim-code-dark</text>
+<text x="20" y="58" fill="#FFFFFF" font-size="18">Standard</text>
+<text x="20" y="82" fill="#FFFFFF" font-size="16" font-weight="bold">Color</text>
+<text x="290" y="82" fill="#FFFFFF" font-size="16" font-weight="bold">Usage Example</text>
+<text x="510" y="24" fill="#FFFFFF" font-size="11">removed colors:</text>
+<text x="510" y="38" fill="#FFFFFF" font-size="11"><tspan fill="#9CDCFE">light blue</tspan>, <tspan fill="#DCDCAA">yellow</tspan>, <tspan fill="#D16969">light red</tspan>, <tspan fill="#C586C0">pink</tspan></text>
+<text x="510" y="58" fill="#FFFFFF" font-size="18">Conservative</text>
+<text x="510" y="80" fill="#FFFFFF" font-size="14" font-style="italic">let g:codedark_conservative = 1</text>
+<text x="800" y="58" fill="#FFFFFF" font-size="18">base16</text>
+<rect x="20.5" y="91.5" width="13" height="13" fill="#1E1E1E" stroke="#808080"/>
+<text x="40" y="104" fill="#808080" font-size="15">#1E1E1E (Back)</text>
+<text x="290" y="104" fill="#808080" font-size="15"></text>
+<rect x="510.5" y="91.5" width="13" height="13" fill="#1E1E1E" stroke="#808080"/>
+<text x="530" y="104" fill="#808080" font-size="15"></text>
+<rect x="20.5" y="113.5" width="13" height="13" fill="#808080" stroke="#808080"/>
+<text x="40" y="126" fill="#808080" font-size="15">#808080 (Gray)</text>
+<text x="290" y="126" fill="#808080" font-size="15">#include</text>
+<rect x="510.5" y="113.5" width="13" height="13" fill="#808080" stroke="#808080"/>
+<text x="530" y="126" fill="#808080" font-size="15">#include</text>
+<rect x="20.5" y="135.5" width="13" height="13" fill="#D4D4D4" stroke="#D4D4D4"/>
+<text x="40" y="148" fill="#D4D4D4" font-size="15">#D4D4D4 (Front)</text>
+<text x="290" y="148" fill="#D4D4D4" font-size="15">normal text</text>
+<rect x="510.5" y="135.5" width="13" height="13" fill="#D4D4D4" stroke="#D4D4D4"/>
+<text x="530" y="148" fill="#D4D4D4" font-size="15">normal text</text>
+<rect x="20.5" y="157.5" width="13" height="13" fill="#C0C0C0" stroke="#C0C0C0"/>
+<text x="40" y="170" fill="#C0C0C0" font-size="15">#C0C0C0 (Silver)</text>
+<text x="290" y="170" fill="#C0C0C0" font-size="15">MyNamespace</text>
+<rect x="510.5" y="157.5" width="13" height="13" fill="#C0C0C0" stroke="#C0C0C0"/>
+<text x="530" y="170" fill="#C0C0C0" font-size="15">MyNamespace</text>
+<rect x="20.5" y="179.5" width="13" height="13" fill="#9CDCFE" stroke="#9CDCFE"/>
+<text x="40" y="192" fill="#9CDCFE" font-size="15">#9CDCFE (Light Blue)</text>
+<text x="290" y="192" fill="#9CDCFE" font-size="15">myVariable</text>
+<rect x="510.5" y="179.5" width="13" height="13" fill="#D4D4D4" stroke="#D4D4D4"/>
+<text x="530" y="192" fill="#D4D4D4" font-size="15">myVariable</text>
+<rect x="20.5" y="201.5" width="13" height="13" fill="#569CD6" stroke="#569CD6"/>
+<text x="40" y="214" fill="#569CD6" font-size="15">#569CD6 (Blue)</text>
+<text x="290" y="214" fill="#569CD6" font-size="15">public static void</text>
+<rect x="510.5" y="201.5" width="13" height="13" fill="#569CD6" stroke="#569CD6"/>
+<text x="530" y="214" fill="#569CD6" font-size="15">public static void</text>
+<rect x="20.5" y="223.5" width="13" height="13" fill="#223E55" stroke="#808080"/>
+<text x="40" y="236" fill="#808080" font-size="15">#223E55 (Dark Blue)</text>
+<text x="290" y="236" fill="#808080" font-size="15"><tspan font-style="italic">(unused)</tspan></text>
+<rect x="510.5" y="223.5" width="13" height="13" fill="#223E55" stroke="#808080"/>
+<text x="530" y="236" fill="#808080" font-size="15"><tspan font-style="italic">(unused)</tspan></text>
+<rect x="20.5" y="245.5" width="13" height="13" fill="#4EC9B0" stroke="#4EC9B0"/>
+<text x="40" y="258" fill="#4EC9B0" font-size="15">#4EC9B0 (Blue Green)</text>
+<text x="290" y="258" fill="#4EC9B0" font-size="15">MyClass</text>
+<rect x="510.5" y="245.5" width="13" height="13" fill="#4EC9B0" stroke="#4EC9B0"/>
+<text x="530" y="258" fill="#4EC9B0" font-size="15">MyClass</text>
+<rect x="20.5" y="267.5" width="13" height="13" fill="#6A9955" stroke="#6A9955"/>
+<text x="40" y="280" fill="#6A9955" font-size="15">#6A9955 (Green)</text>
+<text x="290" y="280" fill="#6A9955" font-size="15">/* comment */</text>
+<rect x="510.5" y="267.5" width="13" height="13" fill="#6A9955" stroke="#6A9955"/>
+<text x="530" y="280" fill="#6A9955" font-size="15">/* comment */</text>
+<rect x="20.5" y="289.5" width="13" height="13" fill="#B5CEA8" stroke="#B5CEA8"/>
+<text x="40" y="302" fill="#B5CEA8" font-size="15">#B5CEA8 (Light Green)</text>
+<text x="290" y="302" fill="#B5CEA8" font-size="15">1.23f</text>
+<rect x="510.5" y="289.5" width="13" height="13" fill="#B5CEA8" stroke="#B5CEA8"/>
+<text x="530" y="302" fill="#B5CEA8" font-size="15">1.23f</text>
+<rect x="20.5" y="311.5" width="13" height="13" fill="#DCDCAA" stroke="#DCDCAA"/>
+<text x="40" y="324" fill="#DCDCAA" font-size="15">#DCDCAA (Yellow)</text>
+<text x="290" y="324" fill="#DCDCAA" font-size="15">myFunction</text>
+<rect x="510.5" y="311.5" width="13" height="13" fill="#D4D4D4" stroke="#D4D4D4"/>
+<text x="530" y="324" fill="#D4D4D4" font-size="15">myFunction</text>
+<rect x="20.5" y="333.5" width="13" height="13" fill="#D7BA7D" stroke="#D7BA7D"/>
+<text x="40" y="346" fill="#D7BA7D" font-size="15">#D7BA7D (Yellow Orange)</text>
+<text x="290" y="346" fill="#D7BA7D" font-size="15">#selector</text>
+<rect x="510.5" y="333.5" width="13" height="13" fill="#D7BA7D" stroke="#D7BA7D"/>
+<text x="530" y="346" fill="#D7BA7D" font-size="15">#selector</text>
+<rect x="20.5" y="355.5" width="13" height="13" fill="#CE9178" stroke="#CE9178"/>
+<text x="40" y="368" fill="#CE9178" font-size="15">#CE9178 (Orange)</text>
+<text x="290" y="368" fill="#CE9178" font-size="15">&quot;string&quot;</text>
+<rect x="510.5" y="355.5" width="13" height="13" fill="#CE9178" stroke="#CE9178"/>
+<text x="530" y="368" fill="#CE9178" font-size="15">&quot;string&quot;</text>
+<rect x="20.5" y="377.5" width="13" height="13" fill="#D16969" stroke="#D16969"/>
+<text x="40" y="390" fill="#D16969" font-size="15">#D16969 (Light Red)</text>
+<text x="290" y="390" fill="#D16969" font-size="15">/[0-9]+/</text>
+<rect x="510.5" y="377.5" width="13" height="13" fill="#CE9178" stroke="#CE9178"/>
+<text x="530" y="390" fill="#CE9178" font-size="15">/[0-9]+/</text>
+<rect x="20.5" y="399.5" width="13" height="13" fill="#F44747" stroke="#F44747"/>
+<text x="40" y="412" fill="#F44747" font-size="15">#F44747 (Red)</text>
+<text x="290" y="412" fill="#F44747" font-size="15">error message</text>
+<rect x="510.5" y="399.5" width="13" height="13" fill="#F44747" stroke="#F44747"/>
+<text x="530" y="412" fill="#F44747" font-size="15">error message</text>
+<rect x="20.5" y="421.5" width="13" height="13" fill="#C586C0" stroke="#C586C0"/>
+<text x="40" y="434" fill="#C586C0" font-size="15">#C586C0 (Pink)</text>
+<text x="290" y="434" fill="#C586C0" font-size="15">else if</text>
+<rect x="510.5" y="421.5" width="13" height="13" fill="#569CD6" stroke="#569CD6"/>
+<text x="530" y="434" fill="#569CD6" font-size="15">else if</text>
+<rect x="20.5" y="443.5" width="13" height="13" fill="#646695" stroke="#646695"/>
+<text x="40" y="456" fill="#646695" font-size="15">#646695 (Violet)</text>
+<text x="290" y="456" fill="#646695" font-size="15">CONSTANT <tspan font-style="italic">(unused)</tspan></text>
+<rect x="510.5" y="443.5" width="13" height="13" fill="#646695" stroke="#646695"/>
+<text x="530" y="456" fill="#646695" font-size="15">CONSTANT <tspan font-style="italic">(unused)</tspan></text>
+<rect x="800.5" y="91.5" width="13" height="13" fill="#1E1E1E" stroke="#808080"/>
+<text x="820" y="104" fill="#808080" font-size="15">base00</text>
+<rect x="800.5" y="113.5" width="13" height="13" fill="#262626" stroke="#808080"/>
+<text x="820" y="126" fill="#808080" font-size="15">base01</text>
+<rect x="800.5" y="135.5" width="13" height="13" fill="#303030" stroke="#808080"/>
+<text x="820" y="148" fill="#808080" font-size="15">base02</text>
+<rect x="800.5" y="157.5" width="13" height="13" fill="#3C3C3C" stroke="#808080"/>
+<text x="820" y="170" fill="#808080" font-size="15">base03</text>
+<rect x="800.5" y="179.5" width="13" height="13" fill="#808080" stroke="#808080"/>
+<text x="820" y="192" fill="#808080" font-size="15">base04</text>
+<rect x="800.5" y="201.5" width="13" height="13" fill="#D4D4D4" stroke="#D4D4D4"/>
+<text x="820" y="214" fill="#D4D4D4" font-size="15">base05</text>
+<rect x="800.5" y="223.5" width="13" height="13" fill="#E9E9E9" stroke="#E9E9E9"/>
+<text x="820" y="236" fill="#E9E9E9" font-size="15">base06</text>
+<rect x="800.5" y="245.5" width="13" height="13" fill="#FFFFFF" stroke="#FFFFFF"/>
+<text x="820" y="258" fill="#FFFFFF" font-size="15">base07</text>
+<rect x="800.5" y="267.5" width="13" height="13" fill="#D16969" stroke="#D16969"/>
+<text x="820" y="280" fill="#D16969" font-size="15">base08</text>
+<rect x="800.5" y="289.5" width="13" height="13" fill="#B5CEA8" stroke="#B5CEA8"/>
+<text x="820" y="302" fill="#B5CEA8" font-size="15">base09</text>
+<rect x="800.5" y="311.5" width="13" height="13" fill="#D7BA7D" stroke="#D7BA7D"/>
+<text x="820" y="324" fill="#D7BA7D" font-size="15">base0A</text>
+<rect x="800.5" y="333.5" width="13" height="13" fill="#6A9955" stroke="#6A9955"/>
+<text x="820" y="346" fill="#6A9955" font-size="15">base0B</text>
+<rect x="800.5" y="355.5" width="13" height="13" fill="#9CDCFE" stroke="#9CDCFE"/>
+<text x="820" y="368" fill="#9CDCFE" font-size="15">base0C</text>
+<rect x="800.5" y="377.5" width="13" height="13" fill="#569CD6" stroke="#569CD6"/>
+<text x="820" y="390" fill="#569CD6" font-size="15">base0D</text>
+<rect x="800.5" y="399.5" width="13" height="13" fill="#C586C0" stroke="#C586C0"/>
+<text x="820" y="412" fill="#C586C0" font-size="15">base0E</text>
+<rect x="800.5" y="421.5" width="13" height="13" fill="#CE9178" stroke="#CE9178"/>
+<text x="820" y="434" fill="#CE9178" font-size="15">base0F</text>
+</svg>

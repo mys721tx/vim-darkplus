@@ -147,4 +147,6 @@ set renderoptions=type:directx,gamma:1.5,contrast:0.5,geom:1,renmode:5,taamode:1
 
 ## Color Palette
 
-![Color Palette](https://cloud.githubusercontent.com/assets/10374559/23341312/1961f416-fc45-11e6-83ba-d7180c5fdd6d.png)
+![Color Palette](palette.svg)
+
+To regenerate it after changing a color, run `python3 tools/palette.py`.
