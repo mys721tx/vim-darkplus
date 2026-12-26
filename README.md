@@ -1,152 +1,107 @@
-# vim-code-dark
-`vim-code-dark` is a dark **color scheme for [Vim](http://www.vim.org/)** heavily inspired by the look of the Dark+ scheme of [Visual Studio Code](https://code.visualstudio.com/). While many of the colors are same, there are additional colors for specific usage or reserved for future use. The scheme also defines specific GUI colors (e.g. popup menu) and fully supports [`vim-airline`](https://github.com/vim-airline/vim-airline).
+# vim-darkplus
 
-**:exclamation: To install and enable this colorscheme, [read installation instructions](#installation).**
+A dark color scheme for [Vim](https://www.vim.org/) and Neovim, based on the
+Dark+ theme of [Visual Studio Code](https://code.visualstudio.com/). It includes
+themes for [vim-airline](https://github.com/vim-airline/vim-airline) and
+[lightline](https://github.com/itchyny/lightline.vim).
 
-*This colorscheme does also support 256 and 8/16 color terminals. See [installation instructions](#installation) step 3.*
+This is a fork of [vim-code-dark](https://github.com/tomasiser/vim-code-dark) by
+Tomáš Iser.
 
-## Screenshots
-
-### gVim / modern terminals
-![Ruby and NERDTree](https://cloud.githubusercontent.com/assets/10374559/23333137/b86efaa0-fb86-11e6-8c06-813f81c1f9bb.png)
-![Editing HTML and CSS](https://cloud.githubusercontent.com/assets/10374559/23344709/459972a2-fc81-11e6-9b50-c432d998caef.png)
-
-*Code samples [1](http://sandbox.mc.edu/~bennet/ruby/code/), [2](https://tmtheme-editor.herokuapp.com/), [`nerdtree`](https://github.com/scrooloose/nerdtree)*
-
-### Terminals with limited color support
-
-#### Fixed 256 colors
-![Terminal on Debian with 256 colors](https://cloud.githubusercontent.com/assets/10374559/23342967/e61e28c6-fc63-11e6-9ccf-d6189b9e1b61.png)
-
-#### Fixed 8/16 colors
-![Terminal on Debian with 16 colors](https://cloud.githubusercontent.com/assets/10374559/23341713/0e8dd778-fc4d-11e6-8430-b11f161305d7.png)
+![Ruby and NERDTree in MacVim](screenshots/ruby.png)
+![CSS and HTML in MacVim](screenshots/html.png)
 
 ## Installation
 
-### 1) Download
-
-Simply as any other Vim plugins: download manually or follow the standard procedure of your plugin manager:
-* [Vundle](https://github.com/gmarik/vundle)
- ```vim
- Plugin 'tomasiser/vim-code-dark'
- ```
-* [vim-plug](https://github.com/junegunn/vim-plug)
-```vim
-Plug 'tomasiser/vim-code-dark'
-```
-* [builtin package manager](https://vimhelp.org/repeat.txt.html#packages)
-```bash
-# Regular Vim
-mkdir -p ~/.vim/pack/themes/start
-cd ~/.vim/pack/themes/start
-git clone https://github.com/tomasiser/vim-code-dark
-
-# Neovim
-mkdir -p ~/.local/share/nvim/site/pack/themes/start
-cd ~/.local/share/nvim/site/pack/themes/start
-git clone https://github.com/tomasiser/vim-code-dark
-```
-
-### 2) Enable in `.vimrc`
-
-Add the following line to your `.vimrc`:
+With [vim-plug](https://github.com/junegunn/vim-plug):
 
 ```vim
-colorscheme codedark
+Plug 'mys721tx/vim-darkplus'
 ```
 
-### 3) Terminal support
+Or as a Vim package:
 
-#### 3.1) If you use gVim / a modern terminal
-:+1: The colorscheme will work out of the box. No need to setup anything else!
+```zsh
+git clone https://github.com/mys721tx/vim-darkplus ~/.vim/pack/themes/start/vim-darkplus
+```
 
-#### 3.2) If the colors seem to be wrong
-If your terminal supports 256 colors (see [this script](http://www.robmeerman.co.uk/unix/256colours) if you want to test your terminal), you **may need to set `t_Co` to 256** and [possibly also reset the `t_ut` value](http://vi.stackexchange.com/questions/238/tmux-is-changing-part-of-the-background-in-vim) in your `.vimrc` before setting the colorscheme:
+For Neovim, clone into `~/.local/share/nvim/site/pack/themes/start` instead.
+
+Then enable it in your `.vimrc`:
+
 ```vim
-set t_Co=256
-set t_ut=
-colorscheme codedark
+colorscheme darkplus
 ```
 
-(Additionally, if you don't want to or cannot use `t_Co`, you can `let g:codedark_term256=1`.)
+### From vim-code-dark
 
-#### 3.3) If your terminal only supports 8/16 colors
+Replace `codedark` with `darkplus` in your `.vimrc`, including the options:
+`g:codedark_italics` is now `g:darkplus_italics`.
 
-:exclamation: Before following those steps, first try step 3.2) - maybe your terminal does support 256 colors!
+## Options
 
-If your terminal does not support 256 colors, you may want to change your terminal colors:
+Set these before `colorscheme darkplus`:
 
-##### 3.3.1) Some Unix terminals
-Clone [`base16-shell`](https://github.com/chriskempson/base16-shell/) into `~/.config/base16-shell`:
-
-```bash
-git clone https://github.com/chriskempson/base16-shell.git ~/.config/base16-shell
-```
-
-Then copy a script from this (`vim-code-dark`) repository (`base16/templates/shell/scripts/base16-codedark.sh`) into `~/.config/base16-shell/scripts`.
-
-Following the instructions from [`base16-shell`](https://github.com/chriskempson/base16-shell/), you should now modify your `~/.bashrc` or `~/.zshrc` (depending on your shell) and insert the following lines:
-
-```bash
-BASE16_SHELL=$HOME/.config/base16-shell/
-[ -n "$PS1" ] && [ -s $BASE16_SHELL/profile_helper.sh ] && eval "$($BASE16_SHELL/profile_helper.sh)"
-```
-
-Now start a new shell and type the following command: `base16_codedark`.
-
-You should now be able to use Vim with your new colorscheme.
-
-##### 3.3.2) PuTTY
-PuTTY should actually support 256 colors, try following [steps on StackOverflow](http://superuser.com/questions/436910/emulate-256-colors-in-putty-terminal). If it does not work, run `base16/templates/putty/putty/base16-codedark.reg` to modify your registry, then run PuTTY and load `codedark` in the session list. This will modify your PuTTY terminal colors.
-
-## CUSTOMIZATION
-
-**:exclamation: To enable any of the following customizations, put the specific lines before setting the colorscheme**
 ```vim
-" If you don't like many colors and prefer the conservative style of the standard Visual Studio
-let g:codedark_conservative=1
-" If you like the new dark modern colors (Needs feedback!)
-let g:codedark_modern=1
-" Activates italicized comments (make sure your terminal supports italics)
-let g:codedark_italics=1
+" Use fewer colors, like the older Visual Studio style
+let g:darkplus_conservative=1
+" Use the Dark Modern colors
+let g:darkplus_modern=1
+" Use italics for comments
+let g:darkplus_italics=1
 " Make the background transparent
-let g:codedark_transparent=1
-" If you have vim-airline, you can also enable the provided theme
-let g:airline_theme = 'codedark'
-
-colorscheme codedark
+let g:darkplus_transparent=1
+" Use 256 colors whatever t_Co says
+let g:darkplus_term256=1
 ```
 
-## FAQ
+For the status line themes:
 
-### The background color in my terminal is wrong when there is no text!
-Try resetting the `t_ut` value in your `.vimrc` as [described here](http://vi.stackexchange.com/questions/238/tmux-is-changing-part-of-the-background-in-vim):
+```vim
+let g:airline_theme='darkplus'
+let g:lightline={'colorscheme': 'darkplus'}
+```
+
+## Terminals
+
+GUIs and terminals with `termguicolors` set show the exact colors. Other
+terminals get the nearest of 256 colors.
+
+![Vim script in 256 colors](screenshots/256.png)
+
+If the colors or the background look wrong, add this before the color scheme:
+
 ```vim
 set t_Co=256
 set t_ut=
-colorscheme codedark
 ```
 
-### Something is broken but I know how to fix it!
-Pull requests are welcome! Feel free to send one with an explanation!
+For a terminal with only 8 or 16 colors, change its palette:
 
-### Why does file syntax not look exactly like in Visual Studio Code?
-Because Vim uses different syntax rules. This is just a colorscheme for vim, not a syntax definition.
+- With [base16-shell](https://github.com/chriskempson/base16-shell), copy
+  `base16/templates/shell/scripts/base16-darkplus.sh` into its `scripts` folder
+  and run `base16_darkplus` in a new shell.
+- With PuTTY, import `base16/templates/putty/putty/base16-darkplus.reg` and load
+  the `darkplus` session.
 
-### My favourite language has wrong / bad / awful colors!
-There are a lot of syntax definitions with different highlight groups. Feel free to send a pull request with additional highlight groups!
+![Vim script in 16 colors](screenshots/16.png)
 
-### What setup can I see on the first screenshots?
-Screenshots come from gVim on Windows with the following font options and [`vim-airline`](https://github.com/vim-airline/vim-airline) enabled.
+## Color palette
 
-```vim
-set enc=utf-8
-set guifont=Powerline_Consolas:h11
-set renderoptions=type:directx,gamma:1.5,contrast:0.5,geom:1,renmode:5,taamode:1,level:0.5
+![Color palette](palette.svg)
+
+After changing a color, regenerate the palette:
+
+```zsh
+python3 tools/palette.py
 ```
 
-## Color Palette
+To retake the screenshots with MacVim, run this and click each window it opens:
 
-![Color Palette](palette.svg)
+```zsh
+tools/screenshot.zsh
+```
 
-To regenerate it after changing a color, run `python3 tools/palette.py`.
+## License
+
+[MIT](LICENSE.md)
