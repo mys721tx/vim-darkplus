@@ -1,0 +1,29 @@
+/* Page layout */
+body {
+  color: #d4d4d4;
+  margin: 0 auto;
+  width: 80%;
+}
+
+#main .note:hover {
+  content: "Note";
+  font-size: 1.5em;
+}
+
+.container {
+  display: grid;
+  contain: layout;
+  transform: rotate(45deg);
+}
+
+/* Small screens */
+@media (max-width: 600px) {
+  .contents {
+    filter: contrast(80%);
+    display: block;
+  }
+}
+
+a:visited {
+  text-decoration: none;
+}
