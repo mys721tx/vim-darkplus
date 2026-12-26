@@ -8,6 +8,9 @@ themes for [vim-airline](https://github.com/vim-airline/vim-airline) and
 This is a fork of [vim-code-dark](https://github.com/tomasiser/vim-code-dark) by
 Tomáš Iser.
 
+See also [vim-darkmodern](https://github.com/mys721tx/vim-darkmodern)
+and [vim-dark2026](https://github.com/mys721tx/vim-dark2026).
+
 ![Ruby and NERDTree in MacVim](screenshots/ruby.png)
 ![CSS and HTML in MacVim](screenshots/html.png)
 
