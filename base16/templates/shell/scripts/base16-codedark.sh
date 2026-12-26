@@ -10,7 +10,7 @@ fi
 
 color00="1E/1E/1E" # Base 00 - Black
 color01="D1/69/69" # Base 08 - Red
-color02="60/8B/4E" # Base 0B - Green
+color02="6A/99/55" # Base 0B - Green
 color03="D7/BA/7D" # Base 0A - Yellow
 color04="56/9C/D6" # Base 0D - Blue
 color05="C5/86/C0" # Base 0E - Magenta
