@@ -2,14 +2,14 @@
 <rect width="900" height="478" fill="#1E1E1E"/>
 <path d="M494.5 34V464" stroke="#444444"/>
 <path d="M784.5 34V464" stroke="#444444"/>
-<text x="20" y="32" fill="#FFFFFF" font-size="21">vim-code-dark</text>
+<text x="20" y="32" fill="#FFFFFF" font-size="21">vim-darkplus</text>
 <text x="20" y="58" fill="#FFFFFF" font-size="18">Standard</text>
 <text x="20" y="82" fill="#FFFFFF" font-size="16" font-weight="bold">Color</text>
 <text x="290" y="82" fill="#FFFFFF" font-size="16" font-weight="bold">Usage Example</text>
 <text x="510" y="24" fill="#FFFFFF" font-size="11">removed colors:</text>
 <text x="510" y="38" fill="#FFFFFF" font-size="11"><tspan fill="#9CDCFE">light blue</tspan>, <tspan fill="#DCDCAA">yellow</tspan>, <tspan fill="#D16969">light red</tspan>, <tspan fill="#C586C0">pink</tspan></text>
 <text x="510" y="58" fill="#FFFFFF" font-size="18">Conservative</text>
-<text x="510" y="80" fill="#FFFFFF" font-size="14" font-style="italic">let g:codedark_conservative = 1</text>
+<text x="510" y="80" fill="#FFFFFF" font-size="14" font-style="italic">let g:darkplus_conservative = 1</text>
 <text x="800" y="58" fill="#FFFFFF" font-size="18">base16</text>
 <rect x="20.5" y="91.5" width="13" height="13" fill="#1E1E1E" stroke="#808080"/>
 <text x="40" y="104" fill="#808080" font-size="15">#1E1E1E (Back)</text>

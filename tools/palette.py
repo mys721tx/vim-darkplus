@@ -5,8 +5,8 @@ from html import escape
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-VIM = (ROOT / "colors/codedark.vim").read_text(encoding="utf-8")
-BASE16 = (ROOT / "base16/schemes/codedark/codedark.yaml").read_text(encoding="utf-8")
+VIM = (ROOT / "colors/darkplus.vim").read_text(encoding="utf-8")
+BASE16 = (ROOT / "base16/schemes/darkplus/darkplus.yaml").read_text(encoding="utf-8")
 
 # Color name -> usage example, in display order.
 EXAMPLES = {
@@ -32,7 +32,7 @@ EXAMPLES = {
 # Only unconditional definitions start a line, so these are the standard colors.
 colors = dict(re.findall(r"^let s:cd(\w+) = \{'gui': '(#\w{6})'", VIM, re.M))
 aliases = dict(re.findall(
-    r"^if g:codedark_conservative \| let s:cd(\w+) = s:cd(\w+)", VIM, re.M))
+    r"^if g:darkplus_conservative \| let s:cd(\w+) = s:cd(\w+)", VIM, re.M))
 base16 = re.findall(r'^(base\w\w): "(\w{6})"', BASE16, re.M)
 
 syntax = re.findall(r"^let s:cd(\w+) = \{", VIM.split('" Syntax colors:')[1], re.M)
@@ -75,7 +75,7 @@ def readable(color):
 
 
 bold, italic = ' font-weight="bold"', ' font-style="italic"'
-text(20, 32, "vim-code-dark", "#FFFFFF", 21)
+text(20, 32, "vim-darkplus", "#FFFFFF", 21)
 text(20, 58, "Standard", "#FFFFFF", 18)
 text(20, 82, "Color", "#FFFFFF", 16, bold)
 text(290, 82, "Usage Example", "#FFFFFF", 16, bold)
@@ -83,7 +83,7 @@ text(510, 24, "removed colors:", "#FFFFFF", 11)
 text(510, 38, ", ".join(f'<tspan fill="{colors[n]}">{label(n).lower()}</tspan>'
                         for n in EXAMPLES if n in aliases), "#FFFFFF", 11)
 text(510, 58, "Conservative", "#FFFFFF", 18)
-text(510, 80, "let g:codedark_conservative = 1", "#FFFFFF", 14, italic)
+text(510, 80, "let g:darkplus_conservative = 1", "#FFFFFF", 14, italic)
 text(800, 58, "base16", "#FFFFFF", 18)
 
 for i, (name, example) in enumerate(EXAMPLES.items()):
