@@ -6,7 +6,7 @@
 " =============================================================================
 
 let s:term_red = 204
-let s:term_green = 114
+let s:term_green = 107
 let s:term_yellow = 180
 let s:term_blue = 39
 let s:term_purple = 170
@@ -16,8 +16,8 @@ let s:term_grey = 236
 
 let s:p = {'normal': {}, 'inactive': {}, 'insert': {}, 'replace': {}, 'visual': {}, 'tabline': {}}
 
-let s:p.normal.left = [ [ '#262626', '#608B4E', s:term_black, s:term_green, 'bold' ], [ '#608B4E', '#262626', s:term_green, s:term_black ] ]
-let s:p.normal.right = [ [ '#262626', '#608B4E', s:term_black, s:term_green ], [ '#D4D4D4', '#3C3C3C', s:term_white, s:term_grey ], [ '#608B4E', '#262626', s:term_green, s:term_black ] ]
+let s:p.normal.left = [ [ '#262626', '#6A9955', s:term_black, s:term_green, 'bold' ], [ '#6A9955', '#262626', s:term_green, s:term_black ] ]
+let s:p.normal.right = [ [ '#262626', '#6A9955', s:term_black, s:term_green ], [ '#D4D4D4', '#3C3C3C', s:term_white, s:term_grey ], [ '#6A9955', '#262626', s:term_green, s:term_black ] ]
 let s:p.inactive.right = [ [ '#262626', '#569CD6', s:term_black, s:term_blue], [ '#D4D4D4', '#3C3C3C', s:term_white, s:term_grey ] ]
 let s:p.inactive.left = s:p.inactive.right[1:]
 " her
